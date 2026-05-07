@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VSCodeUngu\\repos\\TugasPBO2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{201784DF-AFC4-52D2-FAFD-753FBA80B4D8}|TugasPBO2\\TugasPBO2.csproj|d:\\vscodeungu\\repos\\tugaspbo2\\tugaspbo2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{201784DF-AFC4-52D2-FAFD-753FBA80B4D8}|TugasPBO2\\TugasPBO2.csproj|solutionrelative:tugaspbo2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VSCodeUngu\\repos\\TugasPBO2\\TugasPBO2\\Program.cs",
+              "RelativeDocumentMoniker": "TugasPBO2\\Program.cs",
+              "ToolTip": "D:\\VSCodeUngu\\repos\\TugasPBO2\\TugasPBO2\\Program.cs",
+              "RelativeToolTip": "TugasPBO2\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAADwvy8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T08:42:08.262Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

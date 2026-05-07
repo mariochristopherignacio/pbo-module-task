@@ -1,0 +1,14 @@
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\bin\Debug\net10.0\TugasPBO2.exe
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\bin\Debug\net10.0\TugasPBO2.deps.json
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\bin\Debug\net10.0\TugasPBO2.runtimeconfig.json
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\bin\Debug\net10.0\TugasPBO2.dll
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\bin\Debug\net10.0\TugasPBO2.pdb
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\obj\Debug\net10.0\TugasPBO2.GeneratedMSBuildEditorConfig.editorconfig
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\obj\Debug\net10.0\TugasPBO2.AssemblyInfoInputs.cache
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\obj\Debug\net10.0\TugasPBO2.AssemblyInfo.cs
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\obj\Debug\net10.0\TugasPBO2.csproj.CoreCompileInputs.cache
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\obj\Debug\net10.0\TugasPBO2.dll
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\obj\Debug\net10.0\refint\TugasPBO2.dll
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\obj\Debug\net10.0\TugasPBO2.pdb
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\obj\Debug\net10.0\TugasPBO2.genruntimeconfig.cache
+D:\VSCodeUngu\repos\TugasPBO2\TugasPBO2\obj\Debug\net10.0\ref\TugasPBO2.dll
